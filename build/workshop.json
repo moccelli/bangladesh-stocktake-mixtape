@@ -1,0 +1,981 @@
+{
+ "meta": {
+  "title": "MIXTAPE stakeholder workshop",
+  "date": "6 October 2025",
+  "venue": "BARC Auditorium, Farmgate, Dhaka",
+  "hosts": "Bangladesh Agricultural University (BAU) and Cornell University, with support from SPIA",
+  "people": [
+   [
+    "Chief guest",
+    "Dr. Md. Mahmudur Rahman, Additional Secretary, PPC Wing, Ministry of Agriculture"
+   ],
+   [
+    "Guest of honour",
+    "Dr. Nazmun Nahar Karim, Executive Chairman, BARC"
+   ],
+   [
+    "Special guest",
+    "Dr. Mohammad Khalequzzaman, Director General, BRRI"
+   ],
+   [
+    "Chair",
+    "Dr. Martina Occelli, Cornell University"
+   ],
+   [
+    "Keynote",
+    "Prof. Dr. AHM Saiful Islam, BAU"
+   ]
+  ]
+ },
+ "phases": [
+  [
+   "Mapping innovations",
+   "The stocktake: understanding where we have been.",
+   true
+  ],
+  [
+   "Mapping impacts",
+   "Assessing where we are now.",
+   false
+  ],
+  [
+   "Mapping transitions",
+   "Identifying where we need to go.",
+   false
+  ]
+ ],
+ "facts": [
+  [
+   "143",
+   "modern rice varieties from BRRI and BINA",
+   "135 inbred and 8 hybrid (keynote)"
+  ],
+  [
+   "~80%",
+   "of rice varieties carry IRRI genetic material",
+   "Keynote"
+  ],
+  [
+   "19 of 114",
+   "BRRI varieties released directly with CGIAR support",
+   "16.7% (rice group); the rest came from BRRI's own breeding"
+  ],
+  [
+   "≥90%",
+   "of tilapia farming uses GIFT strains",
+   "Aquaculture group estimate"
+  ],
+  [
+   "+542%",
+   "growth in maize area, 2000–2025",
+   "Wheat and maize group"
+  ],
+  [
+   "~80%",
+   "of wheat consumed in Bangladesh is imported",
+   "Wheat and maize group"
+  ]
+ ],
+ "messages": [
+  "Adoption is the core challenge: many technologies exist, but field-level uptake remains low. Speakers asked the project to explain why.",
+  "Older rice varieties such as BR3, BR11, BRRI dhan28 and BRRI dhan29 are still widely grown despite newer, improved releases.",
+  "The study should cover both public and private-sector innovations; a regional extension (e.g. through SAARC agricultural centres) was suggested.",
+  "Rice technology adoption is strong compared with other crops; BFRI was credited for aquaculture development."
+ ],
+ "groups": [
+  {
+   "id": "rice",
+   "tab": "Rice",
+   "sector": "Rice",
+   "points": [
+    "BRRI and BINA are the main rice research institutes.",
+    "Boro: BRRI dhan28 and BRRI dhan29 are the most widely adopted. Aman: BRRI dhan49 and BRRI dhan48 are adopted across the country.",
+    "The group defined a “mega variety” as one grown on at least 1 million hectares; others should be called “popular varieties”.",
+    "Of the 114 BRRI varieties, only 19 (16.7%) were released directly with CGIAR support.",
+    "BRRI dhan114 was noted as blast resistant. BRRI dhan110 to 114 were missing from the initial documentation; they have since been added to the register."
+   ],
+   "chartTitle": "Potential rice varieties by acreage share",
+   "chartNote": "Shares as reported at the workshop. They add up to well over 100% in total, but to under 100% within each season, so they are most likely shares of that season's rice area. We grouped them by season using each variety's main season in the register; please confirm.",
+   "varieties": [
+    {
+     "name": "BRRI Dhan 48",
+     "ref": "BRRI dhan48",
+     "share": 46.29,
+     "label": "46.29%",
+     "scaling": null,
+     "season": "Aus",
+     "note": null
+    },
+    {
+     "name": "BRRI Dhan 98",
+     "ref": "BRRI dhan98",
+     "share": 4.66,
+     "label": "4.66%",
+     "scaling": null,
+     "season": "Aus",
+     "note": null
+    },
+    {
+     "name": "BRRI Dhan 89",
+     "ref": "BRRI dhan89",
+     "share": 13.07,
+     "label": "13.07%",
+     "scaling": null,
+     "season": "Boro",
+     "note": null
+    },
+    {
+     "name": "BRRI Dhan 29",
+     "ref": "BRRI dhan29",
+     "share": 10.39,
+     "label": "10.39%",
+     "scaling": null,
+     "season": "Boro",
+     "note": null
+    },
+    {
+     "name": "BRRI Dhan 92",
+     "ref": "BRRI dhan92",
+     "share": 5.97,
+     "label": "5.97%",
+     "scaling": null,
+     "season": "Boro",
+     "note": null
+    },
+    {
+     "name": "BRRI Dhan 28",
+     "ref": "BRRI dhan28",
+     "share": 5.95,
+     "label": "5.95%",
+     "scaling": null,
+     "season": "Boro",
+     "note": null
+    },
+    {
+     "name": "BRRI Dhan 88",
+     "ref": "BRRI dhan88",
+     "share": 5.14,
+     "label": "5.14%",
+     "scaling": null,
+     "season": "Boro",
+     "note": null
+    },
+    {
+     "name": "BRRI Dhan 58",
+     "ref": "BRRI dhan58",
+     "share": 3.03,
+     "label": "3.03%",
+     "scaling": null,
+     "season": "Boro",
+     "note": null
+    },
+    {
+     "name": "BRRI Dhan 49",
+     "ref": "BRRI dhan49",
+     "share": 11.46,
+     "label": "11.46%",
+     "scaling": null,
+     "season": "Aman",
+     "note": null
+    },
+    {
+     "name": "BRRI Dhan 87",
+     "ref": "BRRI dhan87",
+     "share": 7.45,
+     "label": "7.45%",
+     "scaling": null,
+     "season": "Aman",
+     "note": null
+    },
+    {
+     "name": "BRRI Dhan 75",
+     "ref": "BRRI dhan75",
+     "share": 6.21,
+     "label": "6.21%",
+     "scaling": null,
+     "season": "Aman",
+     "note": null
+    },
+    {
+     "name": "BRRI Dhan 52",
+     "ref": "BRRI dhan52",
+     "share": 5.23,
+     "label": "5.23%",
+     "scaling": null,
+     "season": "Aman",
+     "note": null
+    },
+    {
+     "name": "BRRI Dhan 51",
+     "ref": "BRRI dhan51",
+     "share": 4.67,
+     "label": "4.67%",
+     "scaling": null,
+     "season": "Aman",
+     "note": null
+    },
+    {
+     "name": "BR 23",
+     "ref": "BR23",
+     "share": 3.38,
+     "label": "3.38%",
+     "scaling": null,
+     "season": "Aman",
+     "note": null
+    },
+    {
+     "name": "BR 11",
+     "ref": "BR11",
+     "share": 3.11,
+     "label": "3.11%",
+     "scaling": null,
+     "season": "Aman",
+     "note": null
+    }
+   ],
+   "mentions": [
+    [
+     "BRRI dhan114",
+     "Blast resistant (workshop)."
+    ]
+   ]
+  },
+  {
+   "id": "pulses",
+   "tab": "Pulses & peanut",
+   "sector": "Groundnut",
+   "points": [
+    "Over 1,140 varieties of all crops have been released by NARS institutes (excluding BFRI and BTRI) up to 2025; only 213 are considered potential varieties.",
+    "Share of potential varieties among each institute's releases: BRRI 60.9%, BINA 28.4%, BJRI 24.6%, BSRI 23.1%, CDB 23.1%, BWMRI 16.4%, BARI 9.2%.",
+    "CGIAR contributed through germplasm supply, training and parent stock; ICRISAT and ICARDA were credited for chickpea varieties.",
+    "Peanut: BARI Chinabadam-11 and -12 are popular; BINA Chinabadam-10 and -12 are grown country-wide; BINA Chinabadam-6 and -8 suit saline areas.",
+    "Lentil: BARI Masur 8 (iron- and zinc-enriched), BINA Masur 8 (rust resistant) and BINA Masur 12 (root rot, rust and drought resistant) are the potential varieties.",
+    "Chickpea: BARI Chola-10 (heat and drought tolerant) and BINA Chola-8 (resistant to root rot and botrytis grey mould)."
+   ],
+   "chartTitle": "Potential peanut and chickpea varieties by acreage share",
+   "chartNote": "Lentil shares were not reported. Shares are of each crop's area.",
+   "varieties": [
+    {
+     "name": "BARI Chinabadam-10",
+     "ref": "BARI Chinabadam-10",
+     "share": 10,
+     "label": "10%",
+     "scaling": null,
+     "season": "Peanut",
+     "note": null
+    },
+    {
+     "name": "BARI Chinabadam-9",
+     "ref": "BARI Chinabadam-9",
+     "share": 8,
+     "label": "8%",
+     "scaling": null,
+     "season": "Peanut",
+     "note": null
+    },
+    {
+     "name": "BARI Chinabadam-5",
+     "ref": "BARI Chinabadam-5",
+     "share": 6,
+     "label": "6%",
+     "scaling": null,
+     "season": "Peanut",
+     "note": null
+    },
+    {
+     "name": "BARI Chinabadam-12",
+     "ref": "BARI Chinabadam-12",
+     "share": 6,
+     "label": "6%",
+     "scaling": null,
+     "season": "Peanut",
+     "note": "Popular variety."
+    },
+    {
+     "name": "BARI Chinabadam-7",
+     "ref": "BARI Chinabadam-7",
+     "share": 5,
+     "label": "5%",
+     "scaling": null,
+     "season": "Peanut",
+     "note": null
+    },
+    {
+     "name": "BARI Chinabadam-8",
+     "ref": "BARI Chinabadam-8",
+     "share": 5,
+     "label": "5%",
+     "scaling": null,
+     "season": "Peanut",
+     "note": null
+    },
+    {
+     "name": "BINA Chinabadam-1",
+     "ref": "Bina chinabadam-1",
+     "share": 5,
+     "label": "5%",
+     "scaling": null,
+     "season": "Peanut",
+     "note": null
+    },
+    {
+     "name": "BARI Chinabadam-6",
+     "ref": "BARI Chinabadam-6",
+     "share": 4,
+     "label": "4%",
+     "scaling": null,
+     "season": "Peanut",
+     "note": null
+    },
+    {
+     "name": "BARI Chinabadam-11",
+     "ref": "BARI Chinabadam-11",
+     "share": 4,
+     "label": "4%",
+     "scaling": null,
+     "season": "Peanut",
+     "note": "Popular variety."
+    },
+    {
+     "name": "BINA Chinabadam-2",
+     "ref": "Bina chinabadam-2",
+     "share": 4,
+     "label": "4%",
+     "scaling": null,
+     "season": "Peanut",
+     "note": null
+    },
+    {
+     "name": "BINA Chinabadam-5",
+     "ref": "Bina chinabadam-5",
+     "share": 4,
+     "label": "4%",
+     "scaling": null,
+     "season": "Peanut",
+     "note": null
+    },
+    {
+     "name": "BARI Chola-10",
+     "ref": "BARI CHOLA-10",
+     "share": 13,
+     "label": "13%",
+     "scaling": null,
+     "season": "Chickpea",
+     "note": "Heat and drought tolerant."
+    },
+    {
+     "name": "BINA Chola-8",
+     "ref": "BINA CHOLA-8",
+     "share": 12,
+     "label": "12%",
+     "scaling": null,
+     "season": "Chickpea",
+     "note": "Resistant to root rot and botrytis grey mould."
+    },
+    {
+     "name": "BARI Masur 8",
+     "ref": "BARI Masur 8",
+     "share": null,
+     "label": "not reported",
+     "scaling": null,
+     "season": "Lentil",
+     "note": "Iron- and zinc-enriched."
+    },
+    {
+     "name": "BINA Masur 8",
+     "ref": "BINA masur 8",
+     "share": null,
+     "label": "not reported",
+     "scaling": null,
+     "season": "Lentil",
+     "note": "Rust resistant."
+    },
+    {
+     "name": "BINA Masur 12",
+     "ref": "Bina masur 12",
+     "share": null,
+     "label": "not reported",
+     "scaling": null,
+     "season": "Lentil",
+     "note": "Resistant to root rot, rust and drought."
+    }
+   ],
+   "mentions": [
+    [
+     "Bina chinabadam-4",
+     "Potential peanut variety (workshop)."
+    ],
+    [
+     "Bina chinabadam-6",
+     "Potential peanut variety; suited to saline areas (workshop)."
+    ],
+    [
+     "Bina chinabadam-8",
+     "Potential peanut variety; suited to saline areas (workshop)."
+    ],
+    [
+     "Bina chinabadam-10",
+     "Potential peanut variety; grown across the country (workshop)."
+    ],
+    [
+     "Bina chinabadam-12",
+     "Potential peanut variety; grown across the country (workshop)."
+    ]
+   ]
+  },
+  {
+   "id": "cereals",
+   "tab": "Wheat & maize",
+   "sector": "Wheat",
+   "points": [
+    "Maize has grown from a minor crop into one of the most profitable, with 29 varieties and yields above 10 t/ha in many places; area rose about 542% from 2000 to 2025.",
+    "Drivers: hybrid seed, private companies, demand from poultry and livestock feed, and better prices than rice. Bangladesh still imports maize.",
+    "Challenges: producing hybrid seed locally, few incentives for dealers to promote stress-tolerant varieties, and low adoption of salt-tolerant maize.",
+    "Wheat faces heat stress, a shrinking winter and late rice harvests; about 80% of wheat consumed is imported. Wheat blast led to the withdrawal of several BARI varieties, including BARI Gom 26.",
+    "Of 42 wheat varieties, Kanchan and Shatabdi (BARI Gom 21) once dominated. Important now: BARI Gom 25 (salt tolerant), BARI Gom 33 (blast resistant, zinc-rich), and BWMRI Gom 1 to 5 (blast and salt tolerant; Gom 1 and 2 came from Brazil–Bangladesh work and CIMMYT screening of about 25,000 lines).",
+    "Digital tools such as wheat blast and rust warnings and IVR advisory services remain underused; no heat-tolerance breakthrough yet."
+   ],
+   "chartTitle": "Potential wheat and maize varieties by acreage share",
+   "chartNote": "Shares are of each crop's area. Values given as ranges or upper bounds at the workshop are shown as reported.",
+   "varieties": [
+    {
+     "name": "BARI Gom 33",
+     "ref": "BARI Gom 33",
+     "share": 2.5,
+     "label": "2–3%",
+     "scaling": null,
+     "season": "Wheat",
+     "note": "Blast resistant and zinc-rich."
+    },
+    {
+     "name": "BARI Gom 32",
+     "ref": "BARI Gom 32",
+     "share": 0.2,
+     "label": "0.2%",
+     "scaling": null,
+     "season": "Wheat",
+     "note": null
+    },
+    {
+     "name": "BARI Gom 30",
+     "ref": "BARI Gom 30",
+     "share": 0.1,
+     "label": "0.1%",
+     "scaling": null,
+     "season": "Wheat",
+     "note": null
+    },
+    {
+     "name": "BWMRI Gom 4",
+     "ref": "BWMRI GOM 4",
+     "share": 0.1,
+     "label": "0.1%",
+     "scaling": null,
+     "season": "Wheat",
+     "note": null
+    },
+    {
+     "name": "BWMRI Gom 5",
+     "ref": "BWMRI GOM 5",
+     "share": 0.1,
+     "label": "0.1%",
+     "scaling": null,
+     "season": "Wheat",
+     "note": null
+    },
+    {
+     "name": "BWMRI Hybrid baby corn-1",
+     "ref": "BWMRI Hybrid baby corn 1",
+     "share": 1,
+     "label": "<1%",
+     "scaling": null,
+     "season": "Maize",
+     "note": null
+    },
+    {
+     "name": "BWMRI Hybrid Maize-2",
+     "ref": "BWMRI Hybrid Maize 2",
+     "share": 0.1,
+     "label": "<0.1%",
+     "scaling": null,
+     "season": "Maize",
+     "note": "Gaining popularity lately."
+    },
+    {
+     "name": "BARI Hybrid Maize-17 (BHM-17)",
+     "ref": "BARI Hybrid  Maize-17",
+     "share": 0.00048,
+     "label": "0.00048%",
+     "scaling": null,
+     "season": "Maize",
+     "note": "Gaining popularity lately, though its recorded share is negligible."
+    }
+   ],
+   "mentions": [
+    [
+     "BARI Gom 25",
+     "Salt tolerant; important for cultivation (workshop)."
+    ],
+    [
+     "BWMRI GOM 1",
+     "Blast resistant; from Brazil–Bangladesh work and CIMMYT screening (workshop)."
+    ],
+    [
+     "BWMRI GOM 2",
+     "Blast resistant; from Brazil–Bangladesh work and CIMMYT screening (workshop)."
+    ],
+    [
+     "BWMRI GOM 3",
+     "Salt and blast tolerant; important for cultivation (workshop)."
+    ],
+    [
+     "BARI Gom 26",
+     "Discontinued after wheat blast (workshop)."
+    ],
+    [
+     "BARI Gom 21",
+     "Shatabdi; once dominant (workshop)."
+    ],
+    [
+     "KANCHAN",
+     "Once dominant (workshop)."
+    ]
+   ]
+  },
+  {
+   "id": "potato",
+   "tab": "Potato & sweet potato",
+   "sector": "Potato & sweet potato",
+   "points": [
+    "127 potato varieties have been released by public and private sectors, but only 10 to 15 are grown in the field.",
+    "Diamant (BARI Alu-7), Asterix (BARI Alu-25) and Cardinal (BARI Alu-8) together cover more than 60% of potato area.",
+    "Barriers: preference for white or red skin, seed shortages, traditional practices and consumer habits.",
+    "Newer BARI varieties (Alu-62, 72, 73, 86, 89, 90, 97) offer 40–50+ t/ha, stress tolerance, early maturity and processing or export suitability. BARI Alu-62 is expected to replace Diamant; Alu-79 and 86 for early maturity; Alu-89 for export.",
+    "Sweet potato: 17 varieties; BARI Mishti Alu-1 and -8 are the most widely grown. Better seed supply, information and mechanization (labour is scarce) could raise productivity."
+   ],
+   "chartTitle": "Potential potato and sweet potato varieties by acreage share",
+   "chartNote": "Shares are of each crop's area. Potato rows also show the experts' scaling-up potential.",
+   "varieties": [
+    {
+     "name": "BARI Alu-25 (Asterix)",
+     "ref": "BARI Alu-25",
+     "share": 28.14,
+     "label": "28.14%",
+     "scaling": "Very high",
+     "season": "Potato",
+     "note": null
+    },
+    {
+     "name": "BARI Alu-7 (Diamant)",
+     "ref": "BARI Alu-7",
+     "share": 27.69,
+     "label": "27.69%",
+     "scaling": "High",
+     "season": "Potato",
+     "note": null
+    },
+    {
+     "name": "BARI Alu-8 (Cardinal)",
+     "ref": "BARI Alu-8",
+     "share": 9.34,
+     "label": "9.34%",
+     "scaling": "High",
+     "season": "Potato",
+     "note": null
+    },
+    {
+     "name": "BARI Alu-13",
+     "ref": "BARI Alu-13",
+     "share": 7.21,
+     "label": "7.21%",
+     "scaling": "Medium",
+     "season": "Potato",
+     "note": null
+    },
+    {
+     "name": "BARI Alu-29",
+     "ref": "BARI Alu-29",
+     "share": 6.08,
+     "label": "6.08%",
+     "scaling": "Very high",
+     "season": "Potato",
+     "note": null
+    },
+    {
+     "name": "BARI Alu-62",
+     "ref": "BARI Alu-62",
+     "share": 2,
+     "label": "2%",
+     "scaling": "Very high",
+     "season": "Potato",
+     "note": "Expected to become the leading replacement for Diamant."
+    },
+    {
+     "name": "BARI Alu-72",
+     "ref": "BARI Alu-72",
+     "share": 2,
+     "label": "2%",
+     "scaling": "High",
+     "season": "Potato",
+     "note": null
+    },
+    {
+     "name": "BARI Alu-73",
+     "ref": "BARI Alu-73",
+     "share": 1,
+     "label": "1%",
+     "scaling": "Medium",
+     "season": "Potato",
+     "note": null
+    },
+    {
+     "name": "BARI Alu-28 (Lady Rosetta)",
+     "ref": "BARI Alu-28",
+     "share": 0.5,
+     "label": "0.5%",
+     "scaling": "Very high",
+     "season": "Potato",
+     "note": null
+    },
+    {
+     "name": "BARI Mishti Alu-1",
+     "ref": "BARI Mishti Alu-1",
+     "share": 14,
+     "label": "14%",
+     "scaling": null,
+     "season": "Sweet potato",
+     "note": null
+    },
+    {
+     "name": "BARI Mishti Alu-8",
+     "ref": "BARI Mishti Alu-8",
+     "share": 13,
+     "label": "13%",
+     "scaling": null,
+     "season": "Sweet potato",
+     "note": null
+    },
+    {
+     "name": "BARI Mishti Alu-4",
+     "ref": "BARI Mishti Alu-4",
+     "share": 8,
+     "label": "8%",
+     "scaling": null,
+     "season": "Sweet potato",
+     "note": null
+    },
+    {
+     "name": "BARI Mishti Alu-15",
+     "ref": "BARI Mishti Alu-15",
+     "share": 5,
+     "label": "5%",
+     "scaling": null,
+     "season": "Sweet potato",
+     "note": null
+    },
+    {
+     "name": "BARI Mishti Alu-2",
+     "ref": "BARI Mishti Alu-2",
+     "share": 3,
+     "label": "3%",
+     "scaling": null,
+     "season": "Sweet potato",
+     "note": null
+    },
+    {
+     "name": "BARI Mishti Alu-12",
+     "ref": "BARI Mishti Alu-12",
+     "share": 2,
+     "label": "2%",
+     "scaling": null,
+     "season": "Sweet potato",
+     "note": null
+    },
+    {
+     "name": "BARI Mishti Alu-13",
+     "ref": "BARI Mishti Alu-13",
+     "share": 2,
+     "label": "2%",
+     "scaling": null,
+     "season": "Sweet potato",
+     "note": null
+    },
+    {
+     "name": "BARI Mishti Alu-14",
+     "ref": "BARI Mishti Alu-14",
+     "share": 2,
+     "label": "2%",
+     "scaling": null,
+     "season": "Sweet potato",
+     "note": null
+    },
+    {
+     "name": "BARI Mishti Alu-17",
+     "ref": "BARI Mishti Alu-17",
+     "share": 2,
+     "label": "2%",
+     "scaling": null,
+     "season": "Sweet potato",
+     "note": null
+    }
+   ],
+   "mentions": [
+    [
+     "BARI Alu-79",
+     "Early maturing; growing farmer interest (workshop)."
+    ],
+    [
+     "BARI Alu-86",
+     "Early maturing; growing farmer interest (workshop)."
+    ],
+    [
+     "BARI Alu-89",
+     "Export-oriented (workshop)."
+    ],
+    [
+     "BARI Alu-90",
+     "High yield, stress tolerance, processing/export potential (workshop)."
+    ],
+    [
+     "BARI Alu-97",
+     "High yield, stress tolerance, processing/export potential (workshop)."
+    ]
+   ]
+  },
+  {
+   "id": "fish",
+   "tab": "Aquaculture",
+   "sector": "Fish",
+   "points": [
+    "Defining fish “varieties” differs from crops; technology is also feed, management and the whole culture system (extensive to intensive; polyculture, monoculture, biofloc, reservoir).",
+    "Experts suggested giving less weight to species such as rajpunti and koi, and more to mechanization, fish feed and microbial applications.",
+    "The core question is why adoption is not happening; the cycle of research, development, commercialization and funding is incomplete.",
+    "Private companies dominate fingerling and feed supply but are weakly linked to public research. Imported tilapia strains (e.g. GenoMar Supreme, strains from Vietnam and Mozambique) are not systematically recorded or compared.",
+    "Department of Fisheries data could be mapped to target policy."
+   ],
+   "chartTitle": "Fish strains: experts' scaling-up potential",
+   "chartNote": "No acreage shares were reported for fish; the experts rated scaling-up potential instead.",
+   "varieties": [
+    {
+     "name": "Tilapia (GIFT, GIFT-13)",
+     "ref": "Genetically Improved Farmed Tilapia (GIFT)",
+     "share": null,
+     "label": "≥90% of tilapia",
+     "scaling": "Dominant",
+     "season": "Fish",
+     "note": "Most adopted strain; possibly 90% or more of tilapia farming. Introduced through BFRI, DoF and BRAC collaborations."
+    },
+    {
+     "name": "Kalibaush F4",
+     "ref": "Kalibaush-F4",
+     "share": null,
+     "label": "",
+     "scaling": "Very high",
+     "season": "Fish",
+     "note": "BFRI improved strain; gaining farmers' confidence in Mymensingh."
+    },
+    {
+     "name": "G3 Rohu",
+     "ref": "G3 Rohu",
+     "share": null,
+     "label": "",
+     "scaling": "High",
+     "season": "Fish",
+     "note": "WorldFish strain; adoption uneven. Started with 19 farms and 34 hatcheries in Natore and Jashore, later the north; high potential for inland aquaculture in the south-west."
+    },
+    {
+     "name": "Koi F-4",
+     "ref": "Koi F-4",
+     "share": null,
+     "label": "",
+     "scaling": "High",
+     "season": "Fish",
+     "note": "BFRI improved strain."
+    },
+    {
+     "name": "Shuborno Rohu",
+     "ref": "Shuborno Rohu",
+     "share": null,
+     "label": "",
+     "scaling": "Medium",
+     "season": "Fish",
+     "note": "Developed solely by BFRI; farmed in Mymensingh, Jashore, Bogura and Dinajpur."
+    },
+    {
+     "name": "Mola",
+     "ref": "Mola",
+     "share": null,
+     "label": "",
+     "scaling": "Popular",
+     "season": "Fish",
+     "note": "Jointly developed by BAU's Faculty of Fisheries and WorldFish; popular with commercial farms around Mymensingh."
+    }
+   ],
+   "mentions": [
+    [
+     "Genetically Improved Farmed Tilapia (GIFT-13)",
+     "GIFT strains possibly cover 90% or more of tilapia farming (workshop)."
+    ],
+    [
+     "GenoMar",
+     "Privately imported strain; not systematically compared with local strains (workshop)."
+    ]
+   ]
+  },
+  {
+   "id": "mech",
+   "tab": "Mechanization",
+   "sector": "Mechanization",
+   "points": [
+    "BRRI has developed 25 mechanization technologies: 23 by its engineering division and 2 introduced directly from IRRI.",
+    "BARI Multi-crop Thresher threshes wheat, paddy and pulses (99% efficiency claimed); BARI Winnower can be used indoors and built by local workshops.",
+    "BARI Hand and Power Maize Shellers made maize shelling easy and are popular across the country.",
+    "BARI Potato Planter cuts planting cost by 67%; BARI Potato Harvester saves 65% of cost and 70% of labour; BARI Potato Grader sorts by size quickly and cheaply.",
+    "In aquaculture, aerators, pumps and small automatic feeders are spreading where electricity and finance allow.",
+    "Natural resource management practices adopted by farmers include climate-smart practices and villages, farmer field schools, index-based insurance, zero-tillage potato with straw mulch, solar irrigation and community water governance in coastal areas."
+   ],
+   "chartTitle": "",
+   "chartNote": "",
+   "varieties": [],
+   "mentions": [
+    [
+     "BARI Multi-crop Thresher",
+     "Threshes wheat, paddy and pulses; 99% efficiency claimed (workshop)."
+    ],
+    [
+     "BARI Winnower",
+     "Usable indoors in bad weather; locally fabricated (workshop)."
+    ],
+    [
+     "BARI Hand Maize Sheller",
+     "Made maize shelling easy; popular country-wide (workshop)."
+    ],
+    [
+     "BARI Power Maize Sheller",
+     "Made maize shelling easy; popular country-wide (workshop)."
+    ],
+    [
+     "BARI potato planter",
+     "Cuts planting cost by 67% (workshop)."
+    ],
+    [
+     "BARI potato harvester",
+     "Saves 65% of cost and 70% of labour (workshop)."
+    ],
+    [
+     "BARI Potato Grader",
+     "Grades potatoes by size quickly at low cost (workshop)."
+    ],
+    [
+     "Climate-smart villages (CSV)",
+     "Adopted at farmer level (workshop)."
+    ],
+    [
+     "Farmer Field Schools (FFS)",
+     "Adopted at farmer level (workshop)."
+    ],
+    [
+     "Index-based Insurance",
+     "Adopted at farmer level (workshop)."
+    ],
+    [
+     "Potato Production Through Zero-Tillage with Straw Mulch (ZTPM)",
+     "Adopted at farmer level (workshop)."
+    ],
+    [
+     "Solar Irrigation",
+     "Adopted at farmer level (workshop)."
+    ],
+    [
+     "Community-based management of water governance in coastal areas",
+     "Adopted at farmer level (workshop)."
+    ]
+   ]
+  }
+ ],
+ "pipeline": [
+  [
+   "Genetically Improved Rohu (G5)",
+   "In field trials; may grow over 50% faster (WorldFish with DoF, BFRI, universities, hatcheries)."
+  ],
+  [
+   "G4 Silver carp",
+   "Expected in coming years (WorldFish)."
+  ],
+  [
+   "G3 Catla",
+   "Expected in coming years (WorldFish)."
+  ],
+  [
+   "GIFT G-19 Tilapia",
+   "Expected in coming years (WorldFish)."
+  ]
+ ],
+ "missing": [
+  [
+   "BRRI dhan110, 111, 112, 113 and 114",
+   "Asked for by the rice group. Resolved: now in the register, along with BRRI dhan115 to 118."
+  ],
+  [
+   "Rajputi F-4",
+   "BFRI strain rated high potential; the register has Rajputi F-7."
+  ]
+ ],
+ "counts": [
+  [
+   "Rice",
+   147,
+   "Rice"
+  ],
+  [
+   "Maize",
+   29,
+   "Maize"
+  ],
+  [
+   "Wheat",
+   42,
+   "Wheat"
+  ],
+  [
+   "Peanut",
+   24,
+   "Groundnut"
+  ],
+  [
+   "Chickpea",
+   27,
+   "Chickpea"
+  ],
+  [
+   "Lentil",
+   20,
+   "Lentil"
+  ],
+  [
+   "Potato",
+   127,
+   "Potato"
+  ],
+  [
+   "Sweet potato",
+   17,
+   "Sweet potato"
+  ],
+  [
+   "Aquaculture",
+   30,
+   "Fish"
+  ],
+  [
+   "Natural resource management",
+   62,
+   "Natural resource management"
+  ],
+  [
+   "Mechanization",
+   41,
+   "Mechanization"
+  ]
+ ]
+}
